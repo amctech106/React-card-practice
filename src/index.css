@@ -63,5 +63,59 @@ p{
   width: 28%;
   padding: 12px;
   border-radius: 10px;
+  border: 2px solid #3384e0;
   
+}
+
+.inp:focus{
+   border: 2px solid #3384e0;
+}
+
+
+/* میڈیا کیوریز  */
+
+@media (max-width: 1024px) {
+  .main {
+    width: 45%;
+  }
+
+  .inp {
+    width: 42%;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .main {
+    width: 65%;
+  }
+
+  .inp {
+    width: 60%;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .main {
+    width: 85%;
+  }
+
+  .inp {
+    width: 78%;
+  }
+
+  .pic {
+    width: 120px;
+    height: 120px;
+  }
+
+  .buttons > button {
+    padding: 9px 22px;
+    margin: 6px;
+  }
+
+  .userName {
+    font-size: 25px;
+  }
 }
