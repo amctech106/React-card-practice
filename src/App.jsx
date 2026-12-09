@@ -7,8 +7,9 @@ function App() {
   const changHandle = (evt) => {
     const value = evt.target.value;
     setProfile(value);
-    setDesignation("React Developer")
+    setDesignation("React Developer");
   };
+  
   return (
     <>
       <div className="wraper">
@@ -21,7 +22,7 @@ function App() {
             />
           </div>
           <h1 className="userName">{profile || "Your Name"}</h1>
-          <p>{designation|| "Designation"}</p>
+          <p>{designation || "Designation"}</p>
           <div className="buttons">
             <button>Follow</button>
             <button>Message</button>
